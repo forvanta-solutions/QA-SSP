@@ -1,0 +1,23 @@
+{
+  "name": "qa-ssp",
+  "version": "1.0.0",
+  "description": "\"# QA-SSP\"",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/forvanta-solutions/QA-SSP.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/forvanta-solutions/QA-SSP/issues"
+  },
+  "homepage": "https://github.com/forvanta-solutions/QA-SSP#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
